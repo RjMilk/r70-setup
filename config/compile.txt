@@ -1,0 +1,20 @@
+# The firmware never compiles apps ahead of time (everything sits in "verify" = interpreter).
+# The installer compiles these in "speed" mode. Missing packages are skipped.
+com.android.settings
+com.android.systemui
+com.android.dialer
+com.android.contacts
+com.android.mms
+com.android.phone
+com.android.server.telecom
+com.google.android.permissioncontroller
+com.android.intentresolver
+com.google.android.documentsui
+com.google.android.inputmethod.latin
+com.google.android.webview
+com.google.android.gms
+com.android.chrome
+com.whatsapp
+com.dp.op
+com.r70.launcher
+io.github.sspanak.tt9

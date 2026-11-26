@@ -1,0 +1,9 @@
+# Personal device data (serial numbers, settings dumps) never goes into git
+my-phone/
+backup-*/
+tools/
+
+# Build output: the APK is published in Releases
+launcher/launcher.apk
+*.apk
+*.zip
